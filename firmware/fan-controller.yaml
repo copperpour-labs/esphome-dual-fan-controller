@@ -1,0 +1,367 @@
+# ESPHome Dual Fan Controller - Rev 1.0 board firmware
+# github.com/copperpour-labs/esphome-dual-fan-controller
+#
+# Pin map (Rev 1.0 PCB):
+#   IO11 / IO12  Fan 1 / Fan 2 PWM (through MMBT3904, inverted)
+#   IO13 / IO14  Fan 1 / Fan 2 tach (2 pulses/rev)
+#   IO1  / IO2   Fan 1 / Fan 2 present sense (ADC1, ~2.6V present)
+#   IO47 / IO48  Fan 1 / Fan 2 status LED (red)
+#   IO21         RGB status LED data (GL5050 via 74AHCT1G125)
+#   IO8  / IO9   I2C SDA / SCL (Qwiic J4)
+
+substitutions:
+  name: fan-controller
+  friendly_name: Fan Controller
+
+esphome:
+  name: ${name}
+  friendly_name: ${friendly_name}
+  min_version: 2026.4.0
+  name_add_mac_suffix: false
+  on_boot:
+    priority: -100
+    then:
+      - light.turn_on:
+          id: status_rgb
+          red: 0%
+          green: 0%
+          blue: 100%
+          brightness: 30%
+
+esp32:
+  variant: esp32s3
+  flash_size: 16MB
+  framework:
+    type: esp-idf
+
+logger:
+
+api:
+  encryption:
+    key: !secret fan_controller_encryption_key
+  reboot_timeout: 0s   # don't reboot when Home Assistant is down; the fail-safe below handles it
+  on_client_connected:
+    - light.turn_on:
+        id: status_rgb
+        red: 0%
+        green: 100%
+        blue: 0%
+        brightness: 20%
+  on_client_disconnected:
+    # Log viewers count as clients too, so only change when none are left.
+    - if:
+        condition:
+          not:
+            api.connected:
+        then:
+          - light.turn_on:
+              id: status_rgb
+              red: 100%
+              green: 50%
+              blue: 0%
+              brightness: 30%
+
+ota:
+  - platform: esphome
+
+wifi:
+  ssid: !secret wifi_ssid
+  password: !secret wifi_password
+  ap:
+    ssid: "Fan-Controller Fallback"
+    password: !secret fan_controller_ap_password
+
+captive_portal:
+
+globals:
+  - id: fan1_stall
+    type: int
+    initial_value: '0'
+  - id: fan2_stall
+    type: int
+    initial_value: '0'
+  - id: api_lost_s
+    type: int
+    initial_value: '0'
+  - id: failsafe_active
+    type: bool
+    initial_value: 'false'
+
+# ---------------------------------------------------------------------------
+# Outputs. Every ledc output uses the same frequency: LEDC channels share
+# hardware timers in pairs, and a different frequency on a shared timer
+# silently breaks the fan PWM (found in the breadboard test).
+# ---------------------------------------------------------------------------
+output:
+  - platform: ledc
+    id: fan1_pwm
+    pin: GPIO11
+    frequency: 3080Hz
+    inverted: true          # transistor pulls D+ low
+    min_power: 0.30         # fan has a ~550 RPM floor below ~29% duty
+    zero_means_zero: true   # 0% still means off
+
+  - platform: ledc
+    id: fan2_pwm
+    pin: GPIO12
+    frequency: 3080Hz
+    inverted: true
+    min_power: 0.30
+    zero_means_zero: true
+
+  - platform: ledc
+    id: fan1_led_out
+    pin: GPIO47
+    frequency: 3080Hz
+
+  - platform: ledc
+    id: fan2_led_out
+    pin: GPIO48
+    frequency: 3080Hz
+
+fan:
+  - platform: speed
+    id: fan1
+    name: "Fan 1"
+    output: fan1_pwm
+    speed_count: 100
+    restore_mode: RESTORE_DEFAULT_ON   # a reboot never leaves the fan off
+
+  - platform: speed
+    id: fan2
+    name: "Fan 2"
+    output: fan2_pwm
+    speed_count: 100
+    restore_mode: RESTORE_DEFAULT_ON
+
+# ---------------------------------------------------------------------------
+# Sensors
+# ---------------------------------------------------------------------------
+i2c:
+  sda: GPIO8
+  scl: GPIO9
+  frequency: 100kHz
+
+sensor:
+  - platform: pulse_counter
+    id: fan1_rpm
+    name: "Fan 1 RPM"
+    pin: GPIO13
+    unit_of_measurement: RPM
+    update_interval: 2s
+    internal_filter: 13us
+    filters:
+      - multiply: 0.5
+
+  - platform: pulse_counter
+    id: fan2_rpm
+    name: "Fan 2 RPM"
+    pin: GPIO14
+    unit_of_measurement: RPM
+    update_interval: 2s
+    internal_filter: 13us
+    filters:
+      - multiply: 0.5
+
+  - platform: adc
+    id: fan1_sense
+    name: "Fan 1 Sense"
+    pin: GPIO1
+    attenuation: 12db
+    update_interval: 500ms
+    entity_category: diagnostic
+
+  - platform: adc
+    id: fan2_sense
+    name: "Fan 2 Sense"
+    pin: GPIO2
+    attenuation: 12db
+    update_interval: 500ms
+    entity_category: diagnostic
+
+  # Optional SHT41 on the Qwiic port. Delete this block if you don't have one.
+  - platform: sht4x
+    temperature:
+      name: "Ambient Temperature"
+    humidity:
+      name: "Ambient Humidity"
+    update_interval: 30s
+
+  - platform: internal_temperature
+    name: "ESP32 Temperature"
+
+  - platform: wifi_signal
+    name: "WiFi Signal"
+    update_interval: 60s
+
+  - platform: uptime
+    name: "Uptime"
+
+binary_sensor:
+  - platform: analog_threshold
+    id: fan1_present
+    name: "Fan 1 Present"
+    sensor_id: fan1_sense
+    threshold:
+      upper: 2.0
+      lower: 1.0
+
+  - platform: analog_threshold
+    id: fan2_present
+    name: "Fan 2 Present"
+    sensor_id: fan2_sense
+    threshold:
+      upper: 2.0
+      lower: 1.0
+
+text_sensor:
+  - platform: template
+    id: fan1_status
+    name: "Fan 1 Status"
+    update_interval: never
+
+  - platform: template
+    id: fan2_status
+    name: "Fan 2 Status"
+    update_interval: never
+
+button:
+  - platform: restart
+    name: "Restart"
+
+# ---------------------------------------------------------------------------
+# Lights
+# ---------------------------------------------------------------------------
+light:
+  - platform: monochromatic
+    id: fan1_led
+    name: "Fan 1 LED"
+    output: fan1_led_out
+    default_transition_length: 0s
+    effects:
+      - strobe:
+          name: Slow Blink
+          colors:
+            - state: true
+              brightness: 100%
+              duration: 500ms
+            - state: false
+              duration: 500ms
+      - strobe:
+          name: Fast Blink
+          colors:
+            - state: true
+              brightness: 100%
+              duration: 100ms
+            - state: false
+              duration: 100ms
+
+  - platform: monochromatic
+    id: fan2_led
+    name: "Fan 2 LED"
+    output: fan2_led_out
+    default_transition_length: 0s
+    effects:
+      - strobe:
+          name: Slow Blink
+          colors:
+            - state: true
+              brightness: 100%
+              duration: 500ms
+            - state: false
+              duration: 500ms
+      - strobe:
+          name: Fast Blink
+          colors:
+            - state: true
+              brightness: 100%
+              duration: 100ms
+            - state: false
+              duration: 100ms
+
+  # GL5050RGB01H-W: GRB on the real board (its datasheet says RGB); custom timing
+  - platform: esp32_rmt_led_strip
+    id: status_rgb
+    name: "Status RGB"
+    pin: GPIO21
+    num_leds: 1
+    channel_colors: GRB
+    bit0_high: 300ns
+    bit0_low: 900ns
+    bit1_high: 600ns
+    bit1_low: 600ns
+    reset_low: 300us
+    default_transition_length: 0s
+
+# ---------------------------------------------------------------------------
+# Logic
+# ---------------------------------------------------------------------------
+interval:
+  # Fan status + status LEDs, once per second.
+  #   Running  -> LED solid
+  #   Off      -> LED dim (fan present, commanded off)
+  #   Stalled  -> slow blink (commanded on, no RPM for ~10s)
+  #   PTC tripped -> fast blink (sense lost but tach still pulsing)
+  #   Unplugged -> LED off
+  - interval: 1s
+    then:
+      - lambda: |-
+          auto update = [](fan::Fan *f, sensor::Sensor *rpm_s,
+                           binary_sensor::BinarySensor *pres,
+                           light::LightState *led,
+                           text_sensor::TextSensor *txt, int &stall) {
+            float rpm = (rpm_s->has_state() && !std::isnan(rpm_s->state)) ? rpm_s->state : 0.0f;
+            bool present = pres->has_state() && pres->state;
+            bool on = f->state && f->speed > 0;
+            std::string st;
+            if (!present) {
+              st = rpm > 200 ? "PTC tripped" : "Unplugged";
+              stall = 0;
+            } else if (on) {
+              if (rpm < 200) { if (stall < 20) stall++; } else { stall = 0; }
+              st = stall >= 10 ? "Stalled" : "Running";
+            } else {
+              stall = 0;
+              st = "Off";
+            }
+            if (txt->state == st) return;
+            txt->publish_state(st);
+            if (st == "Unplugged") {
+              auto c = led->turn_off(); c.perform();
+            } else if (st == "Running") {
+              auto c = led->turn_on(); c.set_brightness(1.0f); c.set_effect("None"); c.perform();
+            } else if (st == "Off") {
+              auto c = led->turn_on(); c.set_brightness(0.2f); c.set_effect("None"); c.perform();
+            } else if (st == "Stalled") {
+              auto c = led->turn_on(); c.set_brightness(1.0f); c.set_effect("Slow Blink"); c.perform();
+            } else {
+              auto c = led->turn_on(); c.set_brightness(1.0f); c.set_effect("Fast Blink"); c.perform();
+            }
+          };
+          update(id(fan1), id(fan1_rpm), id(fan1_present), id(fan1_led), id(fan1_status), id(fan1_stall));
+          update(id(fan2), id(fan2_rpm), id(fan2_present), id(fan2_led), id(fan2_status), id(fan2_stall));
+
+  # Local fail-safe: if Home Assistant has been gone for 3 minutes,
+  # run both fans at 100%. Clears when HA reconnects (HA takes over again).
+  - interval: 30s
+    then:
+      - if:
+          condition:
+            api.connected:
+          then:
+            - lambda: |-
+                id(api_lost_s) = 0;
+                id(failsafe_active) = false;
+          else:
+            - lambda: 'id(api_lost_s) += 30;'
+            - if:
+                condition:
+                  lambda: 'return id(api_lost_s) >= 180 && !id(failsafe_active);'
+                then:
+                  - fan.turn_on:
+                      id: fan1
+                      speed: 100
+                  - fan.turn_on:
+                      id: fan2
+                      speed: 100
+                  - lambda: 'id(failsafe_active) = true;'

@@ -1,0 +1,1533 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "7dc2b530-1d34-4de5-a672-ca67645f8cb4")
+	(paper "A4")
+	(lib_symbols)
+	(wire
+		(pts
+			(xy 86.36 92.71) (xy 100.33 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "047646f1-1eac-45f5-b3e7-c00a1e8e539f")
+	)
+	(wire
+		(pts
+			(xy 93.98 50.8) (xy 93.98 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a79c36e-b960-49be-9a0c-52b91ec5c5af")
+	)
+	(wire
+		(pts
+			(xy 151.13 68.58) (xy 151.13 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "14f3a69b-4a7f-4a0f-ad42-e66864b59a93")
+	)
+	(wire
+		(pts
+			(xy 132.08 86.36) (xy 139.7 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1f8e340c-52b0-46d8-92e1-f81067bd8b4b")
+	)
+	(wire
+		(pts
+			(xy 132.08 88.9) (xy 139.7 88.9)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "32ffaf7b-37be-49ce-bf1a-d13e0f73ac86")
+	)
+	(wire
+		(pts
+			(xy 246.38 72.39) (xy 254 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "35656a86-0e16-462a-aba9-fb9fa19443af")
+	)
+	(wire
+		(pts
+			(xy 132.08 121.92) (xy 139.7 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4f9a16b3-c33d-47b3-83fa-1791c24d40fd")
+	)
+	(wire
+		(pts
+			(xy 246.38 69.85) (xy 254 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "50f3a6e7-b83b-49aa-9db7-891e3cdbe051")
+	)
+	(wire
+		(pts
+			(xy 204.47 77.47) (xy 208.28 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5455dfe4-6b77-4034-bc4a-89e350b28578")
+	)
+	(wire
+		(pts
+			(xy 246.38 45.72) (xy 254 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56bccdf3-1a3d-405e-9bb7-64da072c7476")
+	)
+	(wire
+		(pts
+			(xy 132.08 109.22) (xy 156.21 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "581b7541-5511-4bc4-898f-691076167f39")
+	)
+	(wire
+		(pts
+			(xy 134.62 102.87) (xy 132.08 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "59222985-20dc-47f3-aae1-3da15d23554b")
+	)
+	(wire
+		(pts
+			(xy 124.46 63.5) (xy 153.67 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d219488-f691-4fb3-a3c0-bd2751c80f77")
+	)
+	(wire
+		(pts
+			(xy 153.67 95.25) (xy 156.21 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5d5ccabe-f444-4ed0-b441-b6100428ebb4")
+	)
+	(wire
+		(pts
+			(xy 208.28 77.47) (xy 208.28 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "63588003-ef9d-4adb-a683-28d70eb478df")
+	)
+	(wire
+		(pts
+			(xy 133.35 40.64) (xy 124.46 40.64)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "697332df-308d-4765-8484-e08436d5d459")
+	)
+	(wire
+		(pts
+			(xy 83.82 53.34) (xy 93.98 53.34)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6c42e674-b856-450b-b5fb-e0a94e097d3f")
+	)
+	(wire
+		(pts
+			(xy 55.88 48.26) (xy 63.5 48.26)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79a56400-2060-4295-b621-4f619a4ebda9")
+	)
+	(wire
+		(pts
+			(xy 180.34 68.58) (xy 184.15 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7d7f8193-82da-4b11-b571-00ea1c3c7183")
+	)
+	(wire
+		(pts
+			(xy 90.17 146.05) (xy 104.14 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "91874fa6-dec1-4fb3-912e-0288e66b036f")
+	)
+	(wire
+		(pts
+			(xy 86.36 96.52) (xy 100.33 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "962b5bcb-876e-4830-bb1d-97d0a4968760")
+	)
+	(wire
+		(pts
+			(xy 100.33 83.82) (xy 92.71 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "963c05d5-7541-40bc-ac9b-6e392db79934")
+	)
+	(wire
+		(pts
+			(xy 74.93 152.4) (xy 104.14 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a148d6ed-4f0c-4eb7-9b0c-3b7757455518")
+	)
+	(wire
+		(pts
+			(xy 180.34 57.15) (xy 184.15 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a15978f6-ce5d-49a5-b038-e42f3de95188")
+	)
+	(wire
+		(pts
+			(xy 90.17 116.84) (xy 90.17 146.05)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a18e9f78-723b-44a6-8928-6622593e97fb")
+	)
+	(wire
+		(pts
+			(xy 248.92 130.81) (xy 240.03 130.81)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a2b65813-2bcc-4a79-9fa5-44692f84d7a3")
+	)
+	(wire
+		(pts
+			(xy 74.93 113.03) (xy 74.93 152.4)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a7bffb0e-a611-420e-90e0-8881ebedb99b")
+	)
+	(wire
+		(pts
+			(xy 248.92 135.89) (xy 240.03 135.89)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a96feee2-f7a8-420d-b69d-a6ff1f717c15")
+	)
+	(wire
+		(pts
+			(xy 132.08 116.84) (xy 139.7 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b2a9fb3c-d187-42c5-b426-7dc17e33f9e2")
+	)
+	(wire
+		(pts
+			(xy 240.03 114.3) (xy 248.92 114.3)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6a16a0a-48fc-4764-b347-87af33b192a4")
+	)
+	(wire
+		(pts
+			(xy 93.98 50.8) (xy 102.87 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b6c2bd14-5d70-449e-a0c3-e30e0143929d")
+	)
+	(wire
+		(pts
+			(xy 156.21 102.87) (xy 134.62 102.87)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ba6e3d00-9f87-4f97-be08-f044a3cf971e")
+	)
+	(wire
+		(pts
+			(xy 93.98 57.15) (xy 93.98 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c0f1c4c7-7e4c-4af5-9e98-e9af6bcec78d")
+	)
+	(wire
+		(pts
+			(xy 133.35 45.72) (xy 124.46 45.72)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c38069e9-785c-4e67-9f5d-2e15e6507c9c")
+	)
+	(wire
+		(pts
+			(xy 90.17 116.84) (xy 100.33 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c7df4cc4-109d-499c-9d43-11439dd95a3f")
+	)
+	(wire
+		(pts
+			(xy 83.82 60.96) (xy 93.98 60.96)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c97867c0-67dc-4420-9057-35a0ebd19f33")
+	)
+	(wire
+		(pts
+			(xy 55.88 58.42) (xy 63.5 58.42)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb10f987-f44d-4603-8e7f-6f8933be0fc0")
+	)
+	(wire
+		(pts
+			(xy 100.33 105.41) (xy 92.71 105.41)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb179428-4a88-4591-9da9-a26faebb367c")
+	)
+	(wire
+		(pts
+			(xy 151.13 100.33) (xy 156.21 100.33)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb538588-4b71-4bf4-af05-9491946a96cb")
+	)
+	(wire
+		(pts
+			(xy 240.03 118.11) (xy 248.92 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cbfa9cbb-4f39-4a59-ad8b-aa1431cc6dcc")
+	)
+	(wire
+		(pts
+			(xy 153.67 63.5) (xy 153.67 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cf45564f-5e15-4108-886a-cf67556f425e")
+	)
+	(wire
+		(pts
+			(xy 74.93 113.03) (xy 100.33 113.03)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d19fe704-e3ff-455d-bd1a-bacc456c2dc7")
+	)
+	(wire
+		(pts
+			(xy 246.38 54.61) (xy 254 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d764bf01-f347-43b0-931d-fbcfec22f402")
+	)
+	(wire
+		(pts
+			(xy 246.38 59.69) (xy 254 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "dabc44b6-88e9-45b7-a153-f9cad1105d65")
+	)
+	(wire
+		(pts
+			(xy 204.47 142.24) (xy 208.28 140.97)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e579709f-91fb-4deb-a445-78e76bd555b8")
+	)
+	(wire
+		(pts
+			(xy 124.46 68.58) (xy 151.13 68.58)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e67958b6-e30d-488d-9a3c-88cb6251ea1c")
+	)
+	(wire
+		(pts
+			(xy 128.27 142.24) (xy 204.47 142.24)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0a8469d-e97e-4d86-be94-932d6c1258e8")
+	)
+	(wire
+		(pts
+			(xy 93.98 57.15) (xy 102.87 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f2efcd66-ac78-465f-a60a-d9b538b9d369")
+	)
+	(wire
+		(pts
+			(xy 100.33 86.36) (xy 92.71 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f7b5feb4-37d0-49d3-a4de-89f62f421311")
+	)
+	(label "FAN2_SENSE_IN"
+		(at 240.03 130.81 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "01a955c2-a5e0-4492-8e4c-425746b83e36")
+	)
+	(label "SDA"
+		(at 139.7 88.9 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "03339589-9125-48bd-b3a6-ea7fc9d8fb7c")
+	)
+	(label "FAN1_SENSE_IN"
+		(at 240.03 135.89 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0eb57a69-5a28-4c26-9308-e7330341326a")
+	)
+	(label "FAN2_PWM_CTRL"
+		(at 86.36 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "0f83e634-de4c-426f-9fcd-0e470cf8bea6")
+	)
+	(label "WS2812_DATA"
+		(at 254 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "110fbb6b-04e1-4013-a342-6d3e6340a37d")
+	)
+	(label "STATUS_LED2"
+		(at 92.71 105.41 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "1a8fb06d-b431-41e0-a88c-eca3982ba4c4")
+	)
+	(label "FAN2_+12V"
+		(at 180.34 68.58 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "22501ee8-9f4b-4acc-815e-9598ef02f677")
+	)
+	(label "FAN2_PWM_CTRL"
+		(at 55.88 58.42 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "3ae28369-c915-4679-a345-1215e2b405d2")
+	)
+	(label "FAN1_SENSE_IN"
+		(at 139.7 116.84 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "479861da-9b8f-47ff-987f-5fa3ad0c4222")
+	)
+	(label "SCL"
+		(at 139.7 86.36 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "4912a435-4507-48e0-9ed4-e4ab9bfb9401")
+	)
+	(label "STATUS_LED2"
+		(at 254 59.69 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "59c57c36-4f52-403c-904e-0de5659ed7e0")
+	)
+	(label "STATUS_LED1"
+		(at 254 54.61 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5bae402f-4468-42a7-a1e6-4ad2e37eaac0")
+	)
+	(label "SCL"
+		(at 254 69.85 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "5ee0f048-87bb-420f-8507-d9c9934ca74d")
+	)
+	(label "STATUS_LED1"
+		(at 92.71 86.36 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6dccce0e-372c-40e4-9c1a-7dd6227d3788")
+	)
+	(label "FAN1_+12V"
+		(at 240.03 118.11 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "6f3ad3c9-7b7d-4ea0-9cbb-7dd0f92895c8")
+	)
+	(label "FAN1_PWM_CTRL"
+		(at 86.36 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "9f5614eb-2693-4ba4-b659-f2ce13023468")
+	)
+	(label "WS2812_DATA"
+		(at 92.71 83.82 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "b8a1f05e-b3df-4c1d-ab52-7e59e9a904f3")
+	)
+	(label "FAN2_SENSE_IN"
+		(at 139.7 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "be85a925-1db4-46ef-8537-c13fb498d7fb")
+	)
+	(label "FAN1_+12V"
+		(at 133.35 40.64 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "c4e01c52-6db5-4867-9b7f-b242b6a06a78")
+	)
+	(label "FAN2_+12V"
+		(at 240.03 114.3 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "c88cf4ed-56e4-4d1f-8875-0868110ee66f")
+	)
+	(label "FAN1_+12V"
+		(at 180.34 57.15 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "d381c52e-faec-41d1-a645-5052ccda7e6d")
+	)
+	(label "FAN1_PWM_CTRL"
+		(at 55.88 48.26 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "db44d0bd-44cd-4644-8808-693280f76ba2")
+	)
+	(label "FAN2_+12V"
+		(at 133.35 45.72 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e14e048f-1aea-49cd-a8c3-17177ad1da56")
+	)
+	(label "SDA"
+		(at 254 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "e779451c-dd4a-4d5c-95a2-db53cd5deba1")
+	)
+	(sheet
+		(at 214.63 38.1)
+		(size 31.75 49.53)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "0fd9136d-0ebb-466f-ab98-31ebfee70523")
+		(property "Sheetname" "Extras"
+			(at 214.63 37.3884 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "extras.kicad_sch"
+			(at 214.63 88.2146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "WS2812_DATA" input
+			(at 246.38 45.72 0)
+			(uuid "c944ae24-c566-4237-a024-d3f0c9e11e59")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STATUS_LED1" input
+			(at 246.38 54.61 0)
+			(uuid "7f4173f4-c9f3-49d7-a2a6-3b2d2d37216f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STATUS_LED2" input
+			(at 246.38 59.69 0)
+			(uuid "92290e4c-0fe6-4525-ad7f-bd740795ca1d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 246.38 72.39 0)
+			(uuid "91817e00-7b96-49c8-8508-294f6b027b5b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SCL" input
+			(at 246.38 69.85 0)
+			(uuid "a400f796-a84c-42c7-bb64-382eb772fd2e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 248.92 111.76)
+		(size 17.78 26.67)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "1a65d837-2202-4167-bcfc-a90de3ac6641")
+		(property "Sheetname" "Fan Sense"
+			(at 248.92 111.0484 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fan_sense.kicad_sch"
+			(at 248.92 139.0146 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN2_+12V" input
+			(at 248.92 114.3 180)
+			(uuid "ce151b42-ee8a-4df2-a200-f1a608f1d268")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_SENSE_IN" input
+			(at 248.92 135.89 180)
+			(uuid "867f74f5-7bf1-49a3-8bd5-a2b04678b546")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_+12V" input
+			(at 248.92 118.11 180)
+			(uuid "093a9d45-b100-4d2c-ab46-a177d2875900")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN2_SENSE_IN" input
+			(at 248.92 130.81 180)
+			(uuid "1e5a3ca8-647d-41c7-be9c-17936637b5eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 156.21 92.71)
+		(size 31.75 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "339612d0-707a-4083-9ac2-ce5ec72a6667")
+		(property "Sheetname" "Tach Input"
+			(at 156.21 91.9984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "tach_input.kicad_sch"
+			(at 156.21 137.7446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN1_TACH_IN" input
+			(at 156.21 102.87 180)
+			(uuid "ab5eb0d4-88b5-4d2d-b244-5eefbe49107d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN2_TACH" input
+			(at 156.21 100.33 180)
+			(uuid "ef398090-a9bd-4357-8476-67a34ee904bc")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN2_TACH_IN" input
+			(at 156.21 109.22 180)
+			(uuid "dec760ec-7ca7-420a-ba56-40c6dc44a2c5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_TACH" input
+			(at 156.21 95.25 180)
+			(uuid "bff36633-9ff7-4c62-8b10-692f3abd8c81")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 104.14 135.89)
+		(size 24.13 25.4)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "7341b11e-95be-4edc-9815-b5c95a86a34b")
+		(property "Sheetname" "Programming Connector"
+			(at 104.14 135.1784 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "programming_connector.kicad_sch"
+			(at 104.14 161.8746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PROG_+5V" input
+			(at 128.27 142.24 0)
+			(uuid "8eba5847-5e67-4b1e-be32-f61cc12c5c38")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "MICRO_D+" input
+			(at 104.14 146.05 180)
+			(uuid "ee4cd31a-177e-46d6-b818-24622bdd542c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MICRO_D-" input
+			(at 104.14 152.4 180)
+			(uuid "15e72201-3bb9-42af-8bd9-f1ae38621bf8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 184.15 43.18)
+		(size 20.32 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "9d8a1540-d6f1-46d6-8b12-53773dc543cb")
+		(property "Sheetname" "Power"
+			(at 184.15 42.4684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "power.kicad_sch"
+			(at 184.15 81.8646 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN2_+12V" input
+			(at 184.15 68.58 180)
+			(uuid "082f51a7-65d1-4c1c-a56c-f825eeabc2a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_+12V" input
+			(at 184.15 57.15 180)
+			(uuid "029724b4-2ecc-45b5-8372-81b14f764d24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PROG_+5V" input
+			(at 204.47 77.47 0)
+			(uuid "5c75cf10-781c-4719-8d90-4e3d5c9874e5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 63.5 44.45)
+		(size 20.32 20.32)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "a6ebf2df-750e-44c4-a08c-b1d3bc8575f6")
+		(property "Sheetname" "Speed Drivers"
+			(at 63.5 43.7384 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "speed_drivers.kicad_sch"
+			(at 63.5 65.3546 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN1_PWM_CTRL" input
+			(at 63.5 48.26 180)
+			(uuid "f229ef98-ba04-4c96-89df-d3ca6b5cc895")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN2_PWM" input
+			(at 83.82 60.96 0)
+			(uuid "fd7b919b-a4ee-4fd0-9085-39470ef5e37f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN2_PWM_CTRL" input
+			(at 63.5 58.42 180)
+			(uuid "3247d14b-b7b5-4259-be75-dd47e6806776")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_PWM" input
+			(at 83.82 53.34 0)
+			(uuid "46781470-f452-42cb-bd1b-9ffb84071b31")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 100.33 80.01)
+		(size 31.75 44.45)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "c81eba98-6985-458b-b7b2-eff48858da76")
+		(property "Sheetname" "ESP32"
+			(at 100.33 79.2984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "ESP32.kicad_sch"
+			(at 100.33 125.0446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN2_PWM_CTRL" input
+			(at 100.33 96.52 180)
+			(uuid "01df86f6-1ddf-4e18-9706-a848142989d1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SCL" input
+			(at 132.08 86.36 0)
+			(uuid "532e4f37-f407-43ea-8b4a-0ed29beacbb4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN1_SENSE_IN" input
+			(at 132.08 116.84 0)
+			(uuid "4def991a-ce52-4137-b228-e30f9f229512")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SDA" input
+			(at 132.08 88.9 0)
+			(uuid "09ae1168-b82d-4384-be9e-5d0003fa535f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN2_TACH_IN" input
+			(at 132.08 109.22 0)
+			(uuid "69955294-b920-419d-b5d3-2023aacffd43")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN2_SENSE_IN" input
+			(at 132.08 121.92 0)
+			(uuid "2c8f1dbc-e6b2-42a7-b2b9-b5a3e0dc1ef4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN1_TACH_IN" input
+			(at 132.08 105.41 0)
+			(uuid "6bdf1715-ecb7-45e6-ab89-11240a58ccfe")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STATUS_LED_2" input
+			(at 100.33 105.41 180)
+			(uuid "b8ef09e5-1cf4-4275-bf51-d935216405d3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STATUS_LED_1" input
+			(at 100.33 86.36 180)
+			(uuid "2fbc9439-bec8-45c3-a23f-df278d45e1cb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "WS2812_DATA" input
+			(at 100.33 83.82 180)
+			(uuid "df4a04a0-8f41-4008-b2b6-692740f73ba3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_PWM_CTRL" input
+			(at 100.33 92.71 180)
+			(uuid "53c9b354-2cc6-415b-929b-b9f51a18758d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MICRO_D-" input
+			(at 100.33 113.03 180)
+			(uuid "9012da1a-58fb-4aa1-a807-fce4497dde0a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "MICRO_D+" input
+			(at 100.33 116.84 180)
+			(uuid "470b50ef-3906-4466-804d-7713ff94dff4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 102.87 33.02)
+		(size 21.59 38.1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ed2ad468-b0af-4c81-bb38-9e4e4fbcdc0c")
+		(property "Sheetname" "Fan Connectors"
+			(at 102.87 32.3084 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "fan_connectors.kicad_sch"
+			(at 102.87 71.7046 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "FAN2_TACH" input
+			(at 124.46 68.58 0)
+			(uuid "a971506e-34dd-488b-861b-84d5371c97eb")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN1_+12V" input
+			(at 124.46 40.64 0)
+			(uuid "26648f90-fdbc-4d62-9f2e-b38504528235")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN2_+12V" input
+			(at 124.46 45.72 0)
+			(uuid "9848e1cb-3563-4934-b5ea-f837a4a2dc82")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN1_TACH" input
+			(at 124.46 63.5 0)
+			(uuid "b43ac83d-d51c-4107-b57a-a0a53b9b9caf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "FAN2_PWM" input
+			(at 102.87 57.15 180)
+			(uuid "a36684f6-f88e-4f3b-92b5-f83e3727a7e3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "FAN1_PWM" input
+			(at 102.87 50.8 180)
+			(uuid "e77084c9-382a-457a-8dc5-343d9a4b9fdf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Fan Controller"
+				(path "/7dc2b530-1d34-4de5-a672-ca67645f8cb4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

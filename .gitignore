@@ -1,0 +1,16 @@
+# KiCad local state and backups
+*.kicad_prl
+*-backups/
+.history/
+_autosave-*
+_restore_backup_*/
+fp-info-cache
+~*.lck
+*.bak
+# ESPHome
+secrets.yaml
+.esphome/
+# OS / Office
+.DS_Store
+Thumbs.db
+~$*
